@@ -7,6 +7,7 @@ StudyMate is a gamified student planner built with Flutter. It helps students ma
 
 Screenshots of the app are in the [screenshots](screenshots/) folder
 
+
 ## Features
 
 - **Dashboard:** greeting, daily motivational quotes, live stats, today's classes, next exam and upcoming tasks
